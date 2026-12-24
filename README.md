@@ -1,6 +1,6 @@
 # OIBSIP
 
-This repository contains my **data science** internship task submissions.
+This repository contains my **DATA SCIENCE** internship task submissions.
 
 ## Projects
 
